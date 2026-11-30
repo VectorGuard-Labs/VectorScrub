@@ -49,7 +49,7 @@ time = { version = "0.3", features = ["serde", "serde-well-known", "macros"] }
 chrono = { version = "0.4", features = ["serde"] }
 
 # Message queue / jobs
-redis = { version = "0.27", features = ["tokio-comp", "connection-manager", "tokio-rustls-comp"] }
+redis = { version = "1.8", features = ["tokio-comp", "connection-manager", "tokio-rustls-comp"] }
 
 # Validation
 url = "2.5"
