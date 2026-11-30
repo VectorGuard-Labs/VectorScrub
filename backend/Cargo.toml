@@ -53,7 +53,7 @@ redis = { version = "0.27", features = ["tokio-comp", "connection-manager", "tok
 
 # Validation
 url = "2.5"
-validator = { version = "0.20", features = ["derive"] }
+validator = { version = "0.21", features = ["derive"] }
 
 # Observability
 tracing = "0.1"
